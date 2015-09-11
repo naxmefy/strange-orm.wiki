@@ -14,7 +14,7 @@
     * [DataTypes](#datatypes)
     * [Validations](#validations)
     * [Associations](#associations)
-    * [Aggregation](#aggregation)
+    * [Aggregations](#aggregations)
     * [Hooks](#hooks)
     * [Callback or Promises](#callback-promises)
 * [Migrations](#migrations)
@@ -52,7 +52,7 @@
 
 ### Associations
 
-### Aggregation
+### Aggregations
 
 ### Hooks
 
