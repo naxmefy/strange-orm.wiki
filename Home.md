@@ -2,22 +2,70 @@
 
 ## Table of Contents
 
-* [Getting Started](#Getting_Started)
-    * [Installation](#Installation)
-    * [Usage](#Usage)
-* [NoSQL, SQL, Key-Value](#NoSQL_SQL_Key-Value)
-* [Connections](#Connections)
-* [Adapters](#Adapters)
-* [Models](#Models)
-    * [DataTypes](#DataTypes)
-    * [Validations](#Validations)
-    * [Associations](#Associations)
-    * [Hooks / Events](#Hooks_Events)
-    * [Aggregation](#Aggregation)
-    * [Callback / Promises](#Callback_Promises)
-* [Migrations](#Migrations)
-* [Examples](#Examples)
-* [Changelog](#Changelog)
-* [Todos ](#Todos)
+* [Getting Started](#getting-started)
+    * [Installation](#installation)
+    * [Usage](#usage)
+* [NoSQL](#nosql)
+* [SQL](#sql)
+* [Key-Value](#key-value)
+* [Connections](#connections)
+* [Adapters](#adapters)
+* [Models](#models)
+    * [DataTypes](#datatypes)
+    * [Validations](#validations)
+    * [Associations](#associations)
+    * [Aggregation](#aggregation)
+    * [Hooks](#hooks)
+    * [Callback or Promises](#callback-promises)
+* [Migrations](#migrations)
+* [Examples](#examples)
+* [Changelog](#changelog)
+* [Todos ](#todos)
 
 ## Getting Started
+-----
+
+### Installation
+
+### Usage
+
+-----
+## NoSQL
+
+-----
+##SQL 
+
+-----
+##Key Value
+
+-----
+## Connections
+
+-----
+## Adapters
+
+## Models
+
+### DataTypes
+
+### Validations
+
+### Associations
+
+### Aggregation
+
+### Hooks
+
+### Callback or Promises
+
+-----
+## Migrations
+
+-----
+## Examples
+
+-----
+## Changelog
+
+-----
+## Todos
